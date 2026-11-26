@@ -53,6 +53,7 @@ a:focus-visible {
 }
 
 .navigation {
+    position: relative;
     display: flex;
     width: 98.5%;
     height: 12.04vh;
@@ -91,6 +92,9 @@ a:focus-visible {
 
 .navigation__links {
     gap: 2.15vw;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .site-background {
@@ -172,7 +176,7 @@ a:focus-visible {
 
 .profile__roles {
     position: absolute;
-    top: 73.5%;
+    top: 70%;
     right: 2.2%;
     left: 2.2%;
     display: flex;
@@ -180,8 +184,8 @@ a:focus-visible {
     gap: 0.5vw;
     margin: 0;
     text-align: center;
-    font-size: clamp(1.6rem, 1.9vw, 2.7rem);
-    line-height: 0.9;
+    font-size: clamp(1.1rem, 1.55vw, 2.1rem);
+    line-height: 1.05;
 }
 
 .introduction {
@@ -562,12 +566,43 @@ a.contact-card:hover {
     color: #3f403f;
 }
 
+@media (max-width: 900px) {
+    .navigation {
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.75rem 1.25rem;
+        padding: 0.75rem;
+    }
+
+    .navigation__identity,
+    .navigation__links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1rem;
+    }
+
+    .navigation__links {
+        position: static;
+        transform: none;
+    }
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+    .profile__portrait {
+        width: 70%;
+    }
+
+    .profile__roles {
+        top: 68%;
+    }
+}
+
 @media (max-width: 760px) {
     .navigation {
         width: calc(100% - 1rem);
         min-height: 4.25rem;
         height: auto;
-        flex-wrap: wrap;
         justify-content: center;
         gap: 0.75rem 1.25rem;
         margin: 0.5rem;
