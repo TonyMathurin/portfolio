@@ -1,4 +1,4 @@
-:root {
+        :root {
     color-scheme: light;
     font-family: "Fuzzy Bubbles", sans-serif;
     color: #111;
@@ -59,9 +59,9 @@ a:focus-visible {
     min-height: 4rem;
     align-items: center;
     justify-content: space-between;
-    margin: 0 0 0 0.3%;
+    margin: 0 auto;
     padding: 0 2% 0 10.2%;
-    border-radius: 1.6vw;
+    border-radius: 12px;
     background: #9fb8ad;
     font-family: "Ga Maamli", cursive;
     font-size: clamp(1rem, 1.56vw, 1.875rem);
@@ -130,6 +130,8 @@ a:focus-visible {
     width: min(31vw, 32rem);
     min-width: 20rem;
     aspect-ratio: 499 / 612;
+    overflow: hidden;
+    border-radius: 12px;
     transform: translateY(-2vh);
     font-family: "Fuzzy Bubbles", sans-serif;
 }
@@ -189,6 +191,7 @@ a:focus-visible {
     width: 34.75%;
     min-height: 17.04%;
     padding: 2.4vw;
+    border-radius: 12px;
     background: #9fb8ad;
     color: #3f403f;
     font-size: clamp(0.875rem, 1.46vw, 1.75rem);
